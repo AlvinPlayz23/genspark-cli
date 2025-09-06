@@ -1,0 +1,20 @@
+[build-system]
+requires = ['setuptools>=61.0']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name = 'gscli'
+version = '0.1.0'
+description = 'Agentic AI Coding CLI (chat, edit, run, commit, PR)'
+authors = [{name = 'GenSpark AI', email = 'dev@genspark.ai'}]
+readme = ''
+requires-python = '>=3.8'
+dependencies = [
+  'typer>=0.12',
+  'rich>=13.7',
+  'requests>=2.31',
+  'pydantic>=2.5'
+]
+
+[project.scripts]
+gscli = 'gscli.cli:app'

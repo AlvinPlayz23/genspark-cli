@@ -1,0 +1,2 @@
+[console_scripts]
+gscli = gscli.cli:app

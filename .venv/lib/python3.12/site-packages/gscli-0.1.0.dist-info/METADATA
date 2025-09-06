@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: gscli
+Version: 0.1.0
+Summary: Agentic AI Coding CLI (chat, edit, run, commit, PR)
+Author-email: GenSpark AI <dev@genspark.ai>
+Requires-Python: >=3.8
+Requires-Dist: typer>=0.12
+Requires-Dist: rich>=13.7
+Requires-Dist: requests>=2.31
+Requires-Dist: pydantic>=2.5

@@ -1,0 +1,13 @@
+pyproject.toml
+gscli/__init__.py
+gscli/cli.py
+gscli.egg-info/PKG-INFO
+gscli.egg-info/SOURCES.txt
+gscli.egg-info/dependency_links.txt
+gscli.egg-info/entry_points.txt
+gscli.egg-info/requires.txt
+gscli.egg-info/top_level.txt
+gscli/context/collector.py
+gscli/providers/base.py
+gscli/tools/edits.py
+gscli/tools/github.py
